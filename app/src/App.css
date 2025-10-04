@@ -1,38 +1,44 @@
 .App {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.inputBox{
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  font-size: xx-large;
+}
+
+.inputField{
+  padding: 5px;
+  color: darkgray;
+}
+
+.container{
+  border: 1px solid lightblue;
+  padding: 30px;
+
+}
+
+.calculatorBox {
+  display: grid;
+  margin-top: 30px;
+  row-gap: 20px;
+  column-gap: 20px;
+  grid-template-columns: auto auto auto auto;
+
+
+}
+
+.calculatorBox>button {
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
+button{
+  padding: 20px;
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
 }
